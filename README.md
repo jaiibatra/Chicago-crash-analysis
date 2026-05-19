@@ -8,9 +8,9 @@ Overview:
 
 
 Team Members:
-* Jai Batra, jbatr3@uic.edu, 660773673
-* Chris Valdez, cvald4@uic.edu, 670020576
-* Ansh Agora, agora@uic.edu, UIN
+* Jai Batra
+* Chris Valdez
+* Ansh Agora
 
 
 Contributions:
